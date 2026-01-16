@@ -1,0 +1,162 @@
+[
+  {
+    "id": "1",
+    "name": "The Power of Knowledge",
+    "shortDescription": "An inspiring book that explores how knowledge can change your life.",
+    "longDescription": "The Power of Knowledge explores how continuous learning and reading can transform mindset, career, and personal growth through real-life examples and practical ideas.",
+    "price": 19.99,
+    "image": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c"
+  },
+  {
+    "id": "2",
+    "name": "Learning JavaScript",
+    "shortDescription": "A beginner-friendly guide to mastering modern JavaScript.",
+    "longDescription": "This book covers JavaScript fundamentals, ES6+, best practices, and real-world examples to help developers build strong foundations.",
+    "price": 24.99,
+    "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794"
+  },
+  {
+    "id": "3",
+    "name": "History of the World",
+    "shortDescription": "Discover the most important events that shaped our world.",
+    "longDescription": "A journey through ancient civilizations, wars, revolutions, and political movements that shaped human history.",
+    "price": 17.5,
+    "image": "https://images.unsplash.com/photo-1507842217343-583bb7270b66"
+  },
+  {
+    "id": "4",
+    "name": "Think Like a Programmer",
+    "shortDescription": "Improve your problem-solving mindset as a developer.",
+    "longDescription": "This book teaches logical thinking, problem-solving strategies, and programming mindset essential for developers.",
+    "price": 21.0,
+    "image": "https://images.unsplash.com/photo-1516979187457-637abb4f9353"
+  },
+  {
+    "id": "5",
+    "name": "The Science of Everything",
+    "shortDescription": "A simple explanation of complex scientific ideas.",
+    "longDescription": "From physics to biology, this book explains scientific concepts in a clear and engaging way for curious minds.",
+    "price": 18.75,
+    "image": "https://images.unsplash.com/photo-1532012197267-da84d127e765"
+  },
+  {
+    "id": "6",
+    "name": "Business Basics",
+    "shortDescription": "Understand the core principles of modern business.",
+    "longDescription": "Covers entrepreneurship, management, finance, and marketing essentials for beginners.",
+    "price": 22.5,
+    "image": "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70"
+  },
+  {
+    "id": "7",
+    "name": "Mastering React",
+    "shortDescription": "Build modern web apps using React.js.",
+    "longDescription": "Learn React fundamentals, hooks, component patterns, and best practices with hands-on examples.",
+    "price": 26.99,
+    "image": "https://images.unsplash.com/photo-1517430816045-df4b7de11d1d"
+  },
+  {
+    "id": "8",
+    "name": "Creative Writing",
+    "shortDescription": "Unlock your creativity through writing.",
+    "longDescription": "This book helps readers improve storytelling, imagination, and expressive writing skills.",
+    "price": 15.99,
+    "image": "https://images.unsplash.com/photo-1457694587812-e8bf29a43845"
+  },
+  {
+    "id": "9",
+    "name": "Psychology of the Mind",
+    "shortDescription": "Understand how the human mind works.",
+    "longDescription": "Explores behavior, emotions, decision-making, and mental patterns in an easy-to-understand way.",
+    "price": 20.0,
+    "image": "https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d"
+  },
+  {
+    "id": "10",
+    "name": "Data Structures Explained",
+    "shortDescription": "Learn core data structures with clarity.",
+    "longDescription": "Covers arrays, linked lists, stacks, queues, trees, and graphs with practical examples.",
+    "price": 23.5,
+    "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4"
+  },
+  {
+    "id": "11",
+    "name": "Modern CSS Design",
+    "shortDescription": "Design beautiful websites with CSS.",
+    "longDescription": "Learn Flexbox, Grid, animations, and responsive design techniques for modern UI development.",
+    "price": 19.5,
+    "image": "https://images.unsplash.com/photo-1504805572947-34fad45aed93"
+  },
+  {
+    "id": "12",
+    "name": "Node.js in Action",
+    "shortDescription": "Backend development with Node.js.",
+    "longDescription": "Build scalable server-side applications using Node.js, Express, and best practices.",
+    "price": 25.0,
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475"
+  },
+  {
+    "id": "13",
+    "name": "Philosophy 101",
+    "shortDescription": "An introduction to philosophical thinking.",
+    "longDescription": "Covers major philosophers, ideas, and schools of thought that shaped human thinking.",
+    "price": 16.99,
+    "image": "https://images.unsplash.com/photo-1524578271613-d550eacf6090"
+  },
+  {
+    "id": "14",
+    "name": "Digital Marketing Guide",
+    "shortDescription": "Learn modern digital marketing strategies.",
+    "longDescription": "SEO, social media marketing, content strategy, and analytics explained for beginners.",
+    "price": 21.99,
+    "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d"
+  },
+  {
+    "id": "15",
+    "name": "The Art of Focus",
+    "shortDescription": "Improve concentration and productivity.",
+    "longDescription": "Practical techniques to eliminate distractions and achieve deep focus in daily life.",
+    "price": 14.99,
+    "image": "https://images.unsplash.com/photo-1491841550275-ad7854e35ca6"
+  },
+  {
+    "id": "16",
+    "name": "AI for Beginners",
+    "shortDescription": "Introduction to artificial intelligence.",
+    "longDescription": "Explains AI concepts, machine learning basics, and real-world applications in simple terms.",
+    "price": 27.5,
+    "image": "https://images.unsplash.com/photo-1581091870627-3f6b7a2c4d56"
+  },
+  {
+    "id": "17",
+    "name": "Financial Freedom",
+    "shortDescription": "Take control of your personal finances.",
+    "longDescription": "Covers saving, investing, budgeting, and long-term financial planning strategies.",
+    "price": 18.0,
+    "image": "https://images.unsplash.com/photo-1554224154-22dec7ec8818"
+  },
+  {
+    "id": "18",
+    "name": "UX Design Principles",
+    "shortDescription": "Design user-friendly digital products.",
+    "longDescription": "Learn UX research, wireframing, usability testing, and design thinking fundamentals.",
+    "price": 22.99,
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+  },
+  {
+    "id": "19",
+    "name": "Public Speaking Mastery",
+    "shortDescription": "Become a confident speaker.",
+    "longDescription": "Techniques and exercises to improve confidence, communication, and presentation skills.",
+    "price": 16.5,
+    "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d"
+  },
+  {
+    "id": "20",
+    "name": "Startup Journey",
+    "shortDescription": "From idea to successful startup.",
+    "longDescription": "Real-world insights into building, scaling, and managing a startup business.",
+    "price": 24.0,
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+  }
+]
