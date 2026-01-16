@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 const AllBooks = async () => {
-  const res = await fetch("http://localhost:3000/data.json", {
+  const res = await fetch("https://scica9.vercel.app/data.json", {
     cache: "no-store",
   });
   const books = await res.json();

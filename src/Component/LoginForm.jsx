@@ -17,7 +17,8 @@ export default function LoginForm() {
 
     if (email === DEMO_EMAIL && password === DEMO_PASSWORD) {
       document.cookie = "auth=true; path=/";
-      router.push("/");
+      router.push("/allbooks");
+       router.refresh();
     } else {
       setError("Invalid email or password");
     }
