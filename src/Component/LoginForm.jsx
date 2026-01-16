@@ -93,10 +93,7 @@ export default function LoginForm() {
           Sign In
         </button>
 
-        {/* Hint */}
-        <p className="text-xs text-gray-400 text-center mt-4">
-          Demo Email: admin@example.com | Password: 123456
-        </p>
+     
       </form>
     </div>
   );
